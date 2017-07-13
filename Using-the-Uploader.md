@@ -1,5 +1,3 @@
-# Using the Uploader
-
 This is a tool designed to do two major tasks - add tags to your resources and upload them to FHIR servers.
 To use it, you will first have to have some resources to work with. Those can be JSON resources or bundles.
 Typically, you will need to use transaction bundles. Those are JSON structures containing arrays of FHIR resources that the FHIR servers will execute in the order specified.
